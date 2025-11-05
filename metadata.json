@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Translate",
+  "description": "A powerful translation application powered by the Gemini API, offering text translation, transliteration, and text-to-speech audio generation for translated words.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
